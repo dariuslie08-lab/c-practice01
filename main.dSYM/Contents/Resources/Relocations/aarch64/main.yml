@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/dariuslie08gmail.com/c_code/c-practice01/main'
+relocations:     []
+...
